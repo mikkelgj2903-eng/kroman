@@ -1,4 +1,4 @@
-// meta={"simUrl":"https://trg-arcade.userpxt.io/v2.0.59/---simulator","cdnUrl":"https://cdn.makecode.com","version":"0.0.0","target":"arcade","targetVersion":"2.0.59"}
+// meta={"simUrl":"https://trg-arcade.userpxt.io/v2.0.59/---simulator","cdnUrl":"https://cdn.makecode.com","version":"1.0.0","target":"arcade","targetVersion":"2.0.59","repo":"mikkelgj2903-eng/kroman"}
 // total=3263772 new=63.63% cached=34.17% other=2.19%
 (function (ectx) {
 'use strict';
@@ -430,7 +430,7 @@ const pxsim_pxtrt = pxsim.pxtrt;
 const pxsim_numops = pxsim.numops;
 
 
-function _main___P18152(s) {
+function _main___P18247(s) {
 let r0 = s.r0, step = s.pc;
 s.pc = -1;
 
@@ -912,13 +912,13 @@ switch (step) {
     return leave(s, r0)
   default: oops()
 } } }
-_main___P18152.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
-_main___P18152.continuations = [  ]
+_main___P18247.info = {"start":0,"length":0,"line":0,"column":0,"endLine":0,"endColumn":0,"fileName":"main.ts","functionName":"<main>","argumentNames":[]}
+_main___P18247.continuations = [  ]
 
-function _main___P18152_mk(s) {
+function _main___P18247_mk(s) {
     checkStack(s.depth);
     return {
-        parent: s, fn: _main___P18152, depth: s.depth + 1,
+        parent: s, fn: _main___P18247, depth: s.depth + 1,
         pc: 0, retval: undefined, r0: undefined, overwrittenPC: false, lambdaArgs: null,
   tmp_0: undefined,
   tmp_1: undefined,
@@ -43390,5 +43390,5 @@ const sprites_BaseSpriteSayRenderer__C2273_VT = mkVTable({
 
 const breakpoints = setupDebugger(1, ["transparency16___4365","tile2___4367","tile1___4366"])
 
-return _main___P18152
+return _main___P18247
 })
